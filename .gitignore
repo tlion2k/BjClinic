@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Vite / React
+.vite/
+*.log
+
+# Environment files
+.env
+
+# Prisma
+prisma/dev.db
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

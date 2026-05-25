@@ -1,0 +1,98 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  --bg-primary: #0B1020;
+  --bg-secondary: #121A2B;
+  --card-bg: #1A2438;
+  --sidebar-bg: #0F172A;
+  --border: #2A3754;
+  --hover: #162033;
+  --primary: #00D1FF;
+  --primary-hover: #33DCFF;
+  --secondary: #7A5CFF;
+  --accent: #4DA3FF;
+  --glow: #67E8F9;
+  --text-primary: #F3F4F6;
+  --text-secondary: #A1AEBF;
+  --text-disabled: #667085;
+  --success: #22C55E;
+  --warning: #FACC15;
+  --error: #EF4444;
+  --info: #38BDF8;
+  --button-primary: #00D1FF;
+  --button-secondary: #7A5CFF;
+  --button-danger: #EF4444;
+  --button-disabled: #334155;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(0, 209, 255, 0.16), transparent 28%),
+    var(--bg-primary);
+}
+
+.app-shell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.app-header {
+  max-width: 760px;
+  width: 100%;
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 3rem;
+  background: rgba(18, 26, 43, 0.96);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.app-header h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  color: var(--primary);
+}
+
+.app-header p {
+  margin: 0 1rem 1.5rem;
+  color: var(--text-secondary);
+}
+
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.palette-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1rem;
+  text-align: left;
+}
+
+.palette-swatch {
+  height: 60px;
+  border-radius: 14px;
+  margin-bottom: 1rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.palette-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.palette-card p {
+  margin: 0;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,256 @@
+====================================================
+BJ_CLINIC — PALETA DE COLORES
+Modo Oscuro + Modo Claro
+Formato RGB + HEX
+====================================================
+
+##############################
+## MODO OSCURO (RECOMENDADO)
+##############################
+
+==================================
+FONDOS
+==================================
+
+Fondo Principal
+HEX: #0B1020
+RGB: 11, 16, 32
+
+Fondo Secundario
+HEX: #121A2B
+RGB: 18, 26, 43
+
+Cards / Paneles
+HEX: #1A2438
+RGB: 26, 36, 56
+
+Sidebar
+HEX: #0F172A
+RGB: 15, 23, 42
+
+Bordes
+HEX: #2A3754
+RGB: 42, 55, 84
+
+Hover
+HEX: #162033
+RGB: 22, 32, 51
+
+==================================
+COLORES PRINCIPALES
+==================================
+
+Primario Cyan
+HEX: #00D1FF
+RGB: 0, 209, 255
+
+Primario Hover
+HEX: #33DCFF
+RGB: 51, 220, 255
+
+Secundario Morado
+HEX: #7A5CFF
+RGB: 122, 92, 255
+
+Accent Azul
+HEX: #4DA3FF
+RGB: 77, 163, 255
+
+Glow Cyan
+HEX: #67E8F9
+RGB: 103, 232, 249
+
+==================================
+TEXTOS
+==================================
+
+Texto Principal
+HEX: #F3F4F6
+RGB: 243, 244, 246
+
+Texto Secundario
+HEX: #A1AEBF
+RGB: 161, 174, 191
+
+Texto Deshabilitado
+HEX: #667085
+RGB: 102, 112, 133
+
+==================================
+ESTADOS
+==================================
+
+Éxito
+HEX: #22C55E
+RGB: 34, 197, 94
+
+Advertencia
+HEX: #FACC15
+RGB: 250, 204, 21
+
+Error
+HEX: #EF4444
+RGB: 239, 68, 68
+
+Información
+HEX: #38BDF8
+RGB: 56, 189, 248
+
+==================================
+BOTONES
+==================================
+
+Botón Primario
+HEX: #00D1FF
+RGB: 0, 209, 255
+
+Botón Secundario
+HEX: #7A5CFF
+RGB: 122, 92, 255
+
+Botón Peligro
+HEX: #EF4444
+RGB: 239, 68, 68
+
+Botón Deshabilitado
+HEX: #334155
+RGB: 51, 65, 85
+
+
+####################################################
+## MODO CLARO
+####################################################
+
+==================================
+FONDOS
+==================================
+
+Fondo Principal
+HEX: #F8FAFC
+RGB: 248, 250, 252
+
+Fondo Secundario
+HEX: #EEF2F7
+RGB: 238, 242, 247
+
+Cards / Paneles
+HEX: #FFFFFF
+RGB: 255, 255, 255
+
+Sidebar
+HEX: #E2E8F0
+RGB: 226, 232, 240
+
+Bordes
+HEX: #CBD5E1
+RGB: 203, 213, 225
+
+Hover
+HEX: #DCE5F0
+RGB: 220, 229, 240
+
+==================================
+COLORES PRINCIPALES
+==================================
+
+Primario Cyan
+HEX: #06B6D4
+RGB: 6, 182, 212
+
+Primario Hover
+HEX: #0891B2
+RGB: 8, 145, 178
+
+Secundario Morado
+HEX: #7C3AED
+RGB: 124, 58, 237
+
+Accent Azul
+HEX: #3B82F6
+RGB: 59, 130, 246
+
+Glow Claro
+HEX: #BAE6FD
+RGB: 186, 230, 253
+
+==================================
+TEXTOS
+==================================
+
+Texto Principal
+HEX: #0F172A
+RGB: 15, 23, 42
+
+Texto Secundario
+HEX: #475569
+RGB: 71, 85, 105
+
+Texto Deshabilitado
+HEX: #94A3B8
+RGB: 148, 163, 184
+
+==================================
+ESTADOS
+==================================
+
+Éxito
+HEX: #16A34A
+RGB: 22, 163, 74
+
+Advertencia
+HEX: #EAB308
+RGB: 234, 179, 8
+
+Error
+HEX: #DC2626
+RGB: 220, 38, 38
+
+Información
+HEX: #0284C7
+RGB: 2, 132, 199
+
+==================================
+BOTONES
+==================================
+
+Botón Primario
+HEX: #06B6D4
+RGB: 6, 182, 212
+
+Botón Secundario
+HEX: #7C3AED
+RGB: 124, 58, 237
+
+Botón Peligro
+HEX: #DC2626
+RGB: 220, 38, 38
+
+Botón Deshabilitado
+HEX: #CBD5E1
+RGB: 203, 213, 225
+
+
+====================================================
+RECOMENDACIÓN FINAL
+====================================================
+
+USAR:
+- Modo oscuro como principal
+- Modo claro como alternativo
+
+IDEAL PARA:
+- ElectronJS
+- React
+- Material UI
+- Ant Design
+- Dashboards
+- Tablas clínicas
+- Sistemas administrativos
+
+IDENTIDAD VISUAL:
+- tecnológica
+- moderna
+- premium
+- clínica
+- cómoda visualmente
+====================================================

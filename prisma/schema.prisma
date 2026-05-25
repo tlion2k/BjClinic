@@ -1,0 +1,122 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum UsuarioRol {
+  ADMINISTRADOR
+  EMPLEADO
+}
+
+enum MovimientoTipo {
+  INGRESO
+  EGRESO
+  AJUSTE
+}
+
+model Usuario {
+  id            Int         @id @default(autoincrement())
+  correo        String      @unique
+  contrasena    String
+  rol           UsuarioRol  @default(EMPLEADO)
+  activo        Boolean     @default(true)
+  fechaCreacion DateTime    @default(now())
+}
+
+model Personal {
+  id          Int         @id @default(autoincrement())
+  nombre      String
+  telefono    String?
+  correo      String?     @unique
+  especialidad String?
+  comision    Float       @default(0)
+  estado      String?
+  activo      Boolean     @default(true)
+  atenciones  Atencion[]
+  ventas      Venta[]
+}
+
+model Persona {
+  id              Int         @id @default(autoincrement())
+  nombre          String
+  telefono        String?
+  correo          String?
+  direccion       String?
+  fechaNacimiento DateTime?
+  observaciones   String?
+  atenciones      Atencion[]
+  ventas          Venta[]
+}
+
+model Atencion {
+  id              Int                 @id @default(autoincrement())
+  persona         Persona             @relation(fields: [personaId], references: [id])
+  personaId       Int
+  personal        Personal            @relation(fields: [personalId], references: [id])
+  personalId      Int
+  fecha           DateTime            @default(now())
+  horaInicio      DateTime?
+  horaFin         DateTime?
+  observaciones   String?
+  total           Float               @default(0)
+  estado          String?
+  detalleAtenciones DetalleAtencion[]
+}
+
+model DetalleAtencion {
+  id         Int      @id @default(autoincrement())
+  atencion   Atencion @relation(fields: [atencionId], references: [id])
+  atencionId Int
+  insumo     Insumo   @relation(fields: [insumoId], references: [id])
+  insumoId   Int
+  cantidad   Int
+  precio     Float?
+}
+
+model Insumo {
+  id              Int              @id @default(autoincrement())
+  nombre          String
+  codigo          String?          @unique
+  stock           Int              @default(0)
+  precioCompra    Float?
+  precioVenta     Float?
+  categoria       String?
+  movimientos     MovimientoInsumo[]
+  detalleAtenciones DetalleAtencion[]
+  detalleVentas   DetalleVenta[]
+}
+
+model MovimientoInsumo {
+  id          Int           @id @default(autoincrement())
+  insumo      Insumo        @relation(fields: [insumoId], references: [id])
+  insumoId    Int
+  tipo        MovimientoTipo
+  cantidad    Int
+  fecha       DateTime      @default(now())
+  observacion String?
+}
+
+model Venta {
+  id         Int             @id @default(autoincrement())
+  persona    Persona?        @relation(fields: [personaId], references: [id])
+  personaId  Int?
+  personal   Personal?       @relation(fields: [personalId], references: [id])
+  personalId Int?
+  fecha      DateTime        @default(now())
+  total      Float           @default(0)
+  estado     String?
+  detalles   DetalleVenta[]
+}
+
+model DetalleVenta {
+  id       Int    @id @default(autoincrement())
+  venta    Venta  @relation(fields: [ventaId], references: [id])
+  ventaId  Int
+  insumo   Insumo @relation(fields: [insumoId], references: [id])
+  insumoId Int
+  cantidad Int
+  precio    Float
+}
